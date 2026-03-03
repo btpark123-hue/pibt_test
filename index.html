@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>마음의 날씨 — Mood Weather Canvas</title>
+  <meta name="description" content="감정 분석 기반 인터랙티브 날씨 캔버스. 텍스트를 입력하면 당신의 마음이 시각화됩니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Outfit:wght@300;400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <canvas id="canvas"></canvas>
+
+  <!-- Vibe Label -->
+  <div id="vibe-label" class="vibe-label">
+    <div class="label-main">
+      <span id="vibe-icon">✦</span>
+      <span id="vibe-name">MOOD</span>
+    </div>
+    <canvas id="face-canvas" width="60" height="40"></canvas>
+  </div>
+
+  <!-- Typing density indicator -->
+  <div id="density-bar">
+    <div id="density-fill"></div>
+  </div>
+
+  <!-- Center Input Area -->
+  <div id="input-container">
+    <div id="prompt-text">당신의 마음을 적어보세요...</div>
+    <textarea id="mood-input" placeholder="사랑, 기쁨, 슬픔, 불안... 무엇이든 적어보세요" spellcheck="false" autocomplete="off"
+      rows="3"></textarea>
+    <div id="hint">✦ 감정을 담아 자유롭게 타이핑하세요</div>
+  </div>
+
+  <!-- Audio toggle -->
+  <button id="audio-toggle" title="소리 켜기/끄기">🔇</button>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
