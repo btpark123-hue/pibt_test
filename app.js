@@ -3,6 +3,8 @@
  * Interactive emotion-driven particle canvas
  */
 
+console.log("Mood Weather App Initializing...");
+
 // ─── Canvas Setup ───────────────────────────────────────────────────────────
 const canvas = document.getElementById('canvas');
 const ctx = canvas.getContext('2d');
@@ -841,3 +843,7 @@ setTimeout(() => {
         particles.push(new GloomyParticle(Math.random() * W, -20 - Math.random() * 200));
     }
 }, 400);
+
+// Force resize once on startup
+window.dispatchEvent(new Event('resize'));
+
